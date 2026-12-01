@@ -257,6 +257,7 @@ define([
                                 textReply: me.textReply,
                                 textClose: me.textClose,
                                 textComment: me.textComment,
+                                textCtrlEnterHint: me.textCtrlEnterHint,
                                 maxCommLength: Asc.c_oAscMaxCellOrCommentLength,
                                 textMentionComment: me.canRequestSendNotify ? (me.mentionShare ? me.textMention : me.textMentionNotify) : me.textEnterComment
                             })
@@ -1387,6 +1388,7 @@ define([
         textMention             : '+mention will provide access to the document and send an email',
         textMentionNotify       : '+mention will notify the user via email',
         textEnterComment        : 'Enter your comment here',
+        textCtrlEnterHint       : 'Ctrl+Enter to submit',
         textViewResolved        : 'You have not permission for reopen comment',
         txtAccept: 'Accept',
         txtReject: 'Reject',

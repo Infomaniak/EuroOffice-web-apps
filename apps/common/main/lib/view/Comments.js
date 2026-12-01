@@ -332,6 +332,7 @@ define([
                     textAddComment: me.textAddComment,
                     textCancel: me.textCancel,
                     textEnterCommentHint: me.textEnterCommentHint,
+                    textCtrlEnterHint: me.textCtrlEnterHint,
                     maxCommLength: Asc.c_oAscMaxCellOrCommentLength,
                     textComments: me.textComments
                 }));
@@ -519,6 +520,7 @@ define([
                         textReply: me.textReply,
                         textClose: me.textClose,
                         textComment: me.textComment,
+                        textCtrlEnterHint: me.textCtrlEnterHint,
                         maxCommLength: Asc.c_oAscMaxCellOrCommentLength
                     })),
                     emptyText: me.txtEmpty
@@ -970,6 +972,7 @@ define([
         textResolve             : 'Resolve',
         textOpen                : 'Open',
         textEnterCommentHint    : 'Enter your comment here',
+        textCtrlEnterHint       : 'Ctrl+Enter to submit',
         textEdit                : 'Edit',
         textAdd                 : "Add",
         textOpenAgain           : "Open Again",
